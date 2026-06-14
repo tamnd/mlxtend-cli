@@ -1,0 +1,10 @@
+title       = "mlx"
+baseURL     = "https://mlxtend-cli.tamnd.com/"
+description = "Browse mlxtend machine learning library docs"
+contentDir  = "content"
+outputDir   = "public"
+theme       = "tago-doks"
+syntaxHighlight = "true"
+
+[params]
+github = "https://github.com/tamnd/mlxtend-cli"
